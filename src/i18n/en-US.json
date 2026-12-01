@@ -1,0 +1,16 @@
+{
+  "meta.title": "Segmented",
+  "meta.description": "Switch quickly between a small set of mutually exclusive options with controlled state, sizes, block layout, disabled options, and arrow-key navigation.",
+  "props.modelValue": "Current value; controlled when provided.",
+  "props.defaultValue": "Initial value when uncontrolled.",
+  "props.options": "Option list.",
+  "props.disabled": "Disable the whole control.",
+  "props.size": "Size.",
+  "props.block": "Whether to fill the parent width and distribute options evenly.",
+  "props.ariaLabel": "Accessible name for the radio group.",
+  "events.update:modelValue": "Emitted when the selected value changes.",
+  "events.change": "Emitted with the selected value after user interaction.",
+  "slots.option": "Custom option content.",
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Block, disabled, and custom content"
+}

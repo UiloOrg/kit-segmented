@@ -1,0 +1,5 @@
+{
+  "meta.title": "分段控制器",
+  "meta.description": "在少量互斥选项之间快速切换，支持受控、尺寸、块级、禁用与方向键导航。",
+  "examples.FeaturesDemo": "块级、禁用与自定义内容"
+}
