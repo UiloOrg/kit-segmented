@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as USegmented } from './USegmented.vue';
 export type {
   Emits as SegmentedEmits,

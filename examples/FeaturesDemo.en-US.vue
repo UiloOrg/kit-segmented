@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { USegmented } from '@uilo/kit-segmented';
 import { ref } from 'vue';
+
+import { USegmented } from '@uilo/kit-segmented';
 
 const mode = ref<string | number>('day');
 const custom = ref<string | number>('chart');

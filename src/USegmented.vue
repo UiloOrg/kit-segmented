@@ -87,10 +87,10 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
-import { useComponentSize } from '@uilo/kit-config';
+import { useComponentSize, useComponentProps } from '@uilo/kit-config';
 import { computed, ref } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   modelValue: undefined,
   defaultValue: undefined,
   options: () => [],
@@ -99,7 +99,8 @@ const props = withDefaults(defineProps<Props>(), {
   ariaLabel: '',
 });
 const emit = defineEmits<Emits>();
-const size = useComponentSize(props, ['sm', 'md', 'lg'] as const);
+const props = useComponentProps('USegmented', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'] as const, 'USegmented');
 defineSlots<Slots>();
 
 const inner = ref<SegmentedValue | undefined>(props.defaultValue);
@@ -169,7 +170,7 @@ const onKeydown = (event: KeyboardEvent, index: number): void => {
 <template>
   <div
     class="u-segmented"
-    :class="[`u-segmented--${size}`, { 'is-block': block, 'is-disabled': disabled }]"
+    :class="[`u-segmented--${resolvedSize}`, { 'is-block': block, 'is-disabled': disabled }]"
     role="radiogroup"
     :aria-label="ariaLabel || undefined"
   >

@@ -29,8 +29,9 @@ import { USegmented } from '@uilo/kit-segmented';
 
 ```vue
 <script setup lang="ts">
-import { USegmented } from '@uilo/kit-segmented';
 import { ref } from 'vue';
+
+import { USegmented } from '@uilo/kit-segmented';
 
 const view = ref<string | number>('list');
 
@@ -91,8 +92,9 @@ const options = [
 
 ```vue
 <script setup lang="ts">
-import { USegmented } from '@uilo/kit-segmented';
 import { ref } from 'vue';
+
+import { USegmented } from '@uilo/kit-segmented';
 
 const mode = ref<string | number>('day');
 const custom = ref<string | number>('chart');
@@ -215,7 +217,7 @@ const onChange = (value: string | number): void => {
 | `disabled?`     | `boolean`           | `false` | 禁用整个控件。                 |
 | `size?`         | `SegmentedSize`     | `'md'`  | 尺寸。                         |
 | `block?`        | `boolean`           | `false` | 是否占满父容器宽度并均分选项。 |
-| `ariaLabel?`    | `string`            | `—`     | 控件组的无障碍名称。           |
+| `ariaLabel?`    | `string`            | `''`    | 控件组的无障碍名称。           |
 
 ### 事件
 

@@ -29,8 +29,9 @@ import { USegmented } from '@uilo/kit-segmented';
 
 ```vue
 <script setup lang="ts">
-import { USegmented } from '@uilo/kit-segmented';
 import { ref } from 'vue';
+
+import { USegmented } from '@uilo/kit-segmented';
 
 const view = ref<string | number>('list');
 
@@ -91,8 +92,9 @@ const options = [
 
 ```vue
 <script setup lang="ts">
-import { USegmented } from '@uilo/kit-segmented';
 import { ref } from 'vue';
+
+import { USegmented } from '@uilo/kit-segmented';
 
 const mode = ref<string | number>('day');
 const custom = ref<string | number>('chart');
@@ -215,7 +217,7 @@ const onChange = (value: string | number): void => {
 | `disabled?`     | `boolean`           | `false` | Disable the whole control.                                      |
 | `size?`         | `SegmentedSize`     | `'md'`  | Size.                                                           |
 | `block?`        | `boolean`           | `false` | Whether to fill the parent width and distribute options evenly. |
-| `ariaLabel?`    | `string`            | `—`     | Accessible name for the radio group.                            |
+| `ariaLabel?`    | `string`            | `''`    | Accessible name for the radio group.                            |
 
 ### Events
 

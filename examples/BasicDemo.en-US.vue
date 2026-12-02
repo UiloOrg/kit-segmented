@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { USegmented } from '@uilo/kit-segmented';
 import { ref } from 'vue';
+
+import { USegmented } from '@uilo/kit-segmented';
 
 const view = ref<string | number>('list');
 
