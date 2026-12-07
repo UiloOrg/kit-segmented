@@ -96,8 +96,8 @@ const onChange = (value: string | number): void => {
 }
 
 .option-icon {
-  width: 14px;
-  height: 14px;
+  width: var(--uilo-size-14);
+  height: var(--uilo-size-14);
 }
 
 .selected-mark {

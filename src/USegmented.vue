@@ -221,7 +221,7 @@ const onKeydown = (event: KeyboardEvent, index: number): void => {
   justify-content: center;
   gap: var(--uilo-space-1);
   min-width: 0;
-  height: 28px;
+  height: var(--uilo-size-28);
   padding: 0 var(--uilo-space-3);
   color: var(--uilo-color-text-secondary);
   font-family: inherit;
@@ -230,17 +230,17 @@ const onKeydown = (event: KeyboardEvent, index: number): void => {
   white-space: nowrap;
   background: transparent;
   border: 0;
-  border-radius: calc(var(--uilo-radius-md) - 2px);
+  border-radius: calc(var(--uilo-radius-md) - var(--uilo-size-2));
   cursor: pointer;
 }
 
 .u-segmented--sm .u-segmented__item {
-  height: 24px;
+  height: var(--uilo-size-24);
   padding: 0 var(--uilo-space-2);
 }
 
 .u-segmented--lg .u-segmented__item {
-  height: 32px;
+  height: var(--uilo-size-32);
   padding: 0 var(--uilo-space-4);
   font-size: var(--uilo-font-size-13);
 }
