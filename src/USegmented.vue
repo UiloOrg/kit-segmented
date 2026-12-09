@@ -92,6 +92,7 @@ import { computed, ref } from 'vue';
 
 const rawProps = withDefaults(defineProps<Props>(), {
   modelValue: undefined,
+  size: 'md',
   defaultValue: undefined,
   options: () => [],
   disabled: false,
@@ -199,11 +200,19 @@ const onKeydown = (event: KeyboardEvent, index: number): void => {
 .u-segmented {
   display: inline-flex;
   box-sizing: border-box;
+  max-width: 100%;
   gap: 0;
   padding: var(--uilo-space-1);
+  overflow-x: auto;
   background: var(--uilo-color-bg-subtle);
   border-radius: var(--uilo-radius-md);
   font-family: var(--uilo-font-sans);
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.u-segmented::-webkit-scrollbar {
+  display: none;
 }
 
 .u-segmented.is-block {
@@ -220,9 +229,13 @@ const onKeydown = (event: KeyboardEvent, index: number): void => {
   align-items: center;
   justify-content: center;
   gap: var(--uilo-space-1);
-  min-width: 0;
-  height: var(--uilo-size-28);
+  flex: 0 0 auto;
+  min-width: var(--uilo-control-height-touch-min);
+  height: max(var(--uilo-size-28), var(--uilo-control-height-touch-min));
   padding: 0 var(--uilo-space-3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  scroll-snap-align: start;
   color: var(--uilo-color-text-secondary);
   font-family: inherit;
   font-size: var(--uilo-font-size-12);
@@ -235,29 +248,26 @@ const onKeydown = (event: KeyboardEvent, index: number): void => {
 }
 
 .u-segmented--sm .u-segmented__item {
-  height: var(--uilo-size-24);
+  height: max(var(--uilo-size-24), var(--uilo-control-height-touch-min));
   padding: 0 var(--uilo-space-2);
 }
 
 .u-segmented--lg .u-segmented__item {
-  height: var(--uilo-size-32);
+  height: max(var(--uilo-size-32), var(--uilo-control-height-touch-min));
   padding: 0 var(--uilo-space-4);
   font-size: var(--uilo-font-size-13);
 }
 
-.u-segmented__item:hover:not(:disabled) {
-  color: var(--uilo-color-text-primary);
+@media (hover: hover) and (pointer: fine) {
+  .u-segmented__item:hover:not(:disabled) {
+    color: var(--uilo-color-text-primary);
+  }
 }
 
 .u-segmented__item.is-selected {
   color: var(--uilo-color-text-primary);
   background: var(--uilo-color-bg-surface);
   box-shadow: var(--uilo-shadow-sm);
-}
-
-.u-segmented__item:focus-visible {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: var(--uilo-focus-ring-offset);
 }
 
 .u-segmented__item:disabled {

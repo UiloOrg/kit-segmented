@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # USegmented Segmented
 
 English | [简体中文](https://github.com/UiloOrg/kit-segmented/blob/main/README.zh-CN.md)
@@ -189,8 +196,8 @@ const onChange = (value: string | number): void => {
 }
 
 .option-icon {
-  width: 14px;
-  height: 14px;
+  width: var(--uilo-size-14);
+  height: var(--uilo-size-14);
 }
 
 .selected-mark {
