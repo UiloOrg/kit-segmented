@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-segmented/blob/main/READ
 
 Switch quickly between a small set of mutually exclusive options with controlled state, sizes, block layout, disabled options, and arrow-key navigation.
 
-- Category：Navigation
-- Since：0.2.0
-- Repository：[UiloOrg/kit-segmented](https://github.com/UiloOrg/kit-segmented)
-- Documentation：[uilo.dev/components/segmented](https://uilo.dev/components/segmented)
+- Category: Navigation
+- Since: 0.2.0
+- Repository: [UiloOrg/kit-segmented](https://github.com/UiloOrg/kit-segmented)
+- Documentation: [uiloorg.github.io/kit/components/segmented](https://uiloorg.github.io/kit/components/segmented)
 
 ## Install
 

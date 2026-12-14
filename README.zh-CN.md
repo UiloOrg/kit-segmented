@@ -16,7 +16,7 @@
 - 分类：导航
 - 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-segmented](https://github.com/UiloOrg/kit-segmented)
-- 文档：[uilo.dev/zh-CN/components/segmented](https://uilo.dev/zh-CN/components/segmented)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/segmented](https://uiloorg.github.io/kit/zh-CN/components/segmented)
 
 ## 安装
 
