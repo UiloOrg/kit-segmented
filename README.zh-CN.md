@@ -32,7 +32,7 @@ import { USegmented } from '@uilo/kit-segmented';
 
 ## 示例
 
-### 基础用法
+### BasicDemo
 
 ```vue
 <script setup lang="ts">
