@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-segmented/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Switch quickly between a small set of mutually exclusive options with controlled state, sizes, block layout, disabled options, and arrow-key navigation.
 
 - Category: Navigation

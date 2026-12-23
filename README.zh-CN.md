@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-segmented/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 在少量互斥选项之间快速切换，支持受控、尺寸、块级、禁用与方向键导航。
 
 - 分类：导航
