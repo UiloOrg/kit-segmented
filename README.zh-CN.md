@@ -12,7 +12,6 @@
 在少量互斥选项之间快速切换，支持受控、尺寸、块级、禁用与方向键导航。
 
 - 分类：导航
-- 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-segmented](https://github.com/UiloOrg/kit-segmented)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/segmented](https://uiloorg.github.io/kit/zh-CN/components/segmented)
 
