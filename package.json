@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-segmented",
   "version": "1.0.0",
-  "description": "Uilo 分段控制器组件",
+  "description": "Segmented control component for Uilo",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
